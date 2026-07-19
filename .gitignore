@@ -5,6 +5,7 @@ frontend/.env
 documentation/
 tests/
 **/tests/
+.idea/
 
 __pycache__/
 *.pyc
