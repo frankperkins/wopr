@@ -7,6 +7,10 @@ from **xweather**, and turns that into a natural-language answer. Every
 stage of every request is logged to SQLite so the Audit page can show a full
 execution trace.
 
+This project has been developed human-ai interaction as a test to spot bugs,
+coding or achitecture inconsistencies based on a detailed human-redacted 
+PRD.
+
 ```
 Browser → React (Chat/History/Audit/Status) → FastAPI → SQLite
                                               ↘
