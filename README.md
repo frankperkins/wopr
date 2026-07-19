@@ -1,7 +1,7 @@
 # WOPR — Weather Operation Plan Response
 
 A local AI-powered weather assistant. A local LLM (via Ollama) never touches
-the internet directly — it decides when weather data is needed, calls a
+the internet directly it decides when weather data is needed, calls a
 Python **MCP** tool over the real MCP protocol, gets back structured JSON
 from **xweather**, and turns that into a natural-language answer. Every
 stage of every request is logged to SQLite so the Audit page can show a full
